@@ -57,4 +57,5 @@ to the page per sample, so 0.2 % of the CPU at the default interval of 2 s
 
 ## State
 
-Complete, except for step 8, which needs the kernel with the driver.
+Complete. Runs on `/dev/dom` in `mueller-embedded-dom-image`: the values agree with
+`free` and `df`, a busy loop shows as 100 %, and Reboot starts the machine again.

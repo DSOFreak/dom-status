@@ -1,0 +1,6 @@
+ID=poky
+NAME="Poky (Yocto Project Reference Distro)"
+VERSION="6.0.5 (wrynose)"
+VERSION_ID=6.0.5
+PRETTY_NAME="Poky (Yocto Project Reference Distro) 6.0.5 (wrynose)"
+CPE_NAME="cpe:/o:openembedded:poky:6.0.5"

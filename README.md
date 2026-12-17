@@ -2,7 +2,7 @@
 
 A live status window of a Linux system, drawn in the web page that the system
 runs in. The program is written in C, needs only glibc, and talks to the page
-through the device `/dev/dom` of `linux-domio`.
+through the device `/dev/dom` of [linux-domio](https://github.com/DSOFreak/linux-domio).
 
 It shows CPU and memory use with their history, the disk, load, uptime, kernel,
 distribution, interrupts and the five busiest processes. The interval can be
